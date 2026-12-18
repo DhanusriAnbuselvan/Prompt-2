@@ -1,0 +1,33 @@
+Data Extraction: Asking an AI to output data in rows and columns is the first step toward turning unstructured text (like news articles or research papers) into structured datasets that you can later analyze or import into tools like Excel or Python Pandas.
+
+Reduced Fluff: Constraining the AI to a table forces it to be concise and stick strictly to the facts in the article.
+
+How to Structure This Prompt
+To get the best results from ChatGPT (or any LLM), a strong prompt for this task includes three clear instructions:
+
+The Role & Task: Tell the AI to act as an analyst and extract the main idea and supporting points.
+
+The Format Constraint: Explicitly ask for a Markdown table with specific column headers (e.g., Category, Details, Evidence from Article).
+
+The Input Text: Provide the article clearly separated from your instructions (using quotes or triple dashes).
+
+Example Prompt You Can Use:
+Plaintext
+Read the article provided below and summarize its content in a structured Markdown table. 
+
+The table should have two columns:
+1. "Key Element" (Start the first row with "Main Idea", followed by "Supporting Point 1", "Supporting Point 2", etc.)
+2. "Summary" (A clear, concise explanation of that point based only on the text)
+
+Article:
+---
+[Paste your article text here]
+---
+What the Output Looks Like
+Key Element	Summary
+Main Idea	Regular exercise improves both physical health and cognitive function in students.
+Supporting Point 1	Just 30 minutes of daily aerobic activity increases blood flow to the brain, boosting memory retention.
+Supporting Point 2	Students who exercise regularly report lower stress levels during exam periods.
+Would you like to explore prompt engineering or this repository further?
+
+Learn more prompt engineering techniques for AIML
